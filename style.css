@@ -8,10 +8,9 @@
 .Main {
   align-items: center;
   flex: 1;
-  border: solid;
   color: #ffffff;
-  padding: 2em;
-  margin: 2em;
+  padding: 1em;
+  margin: 1em;
 }
 
 .GreetingPhoto {
@@ -20,10 +19,23 @@
     align-items: center;
     gap: 20px;
     color: #afafaf;
+    
+
 }
 
-.Paragraph {
-  text-align: end;
+  #Evil {
+    border: none;
+  }
+
+.Quote {
+  font-size: 12px;
+  text-align: start;
+  max-width: 600px;
+}
+
+.CheatSheet {
+  font-size: 12px;
+  color: #ffd561;
 }
 
 .MainPara {
@@ -33,7 +45,7 @@
 }
 
 .SideBar {
-  display: flex
+  display: flex;
   flex-direction: column;
   width: 130px;
   height: 98vh;
@@ -41,4 +53,33 @@
   color: green;
   padding: 1px;
   text-align: center;
+}
+
+.UnderExplorer {
+  color: #282f40;
+  font-size: 12px;
+}
+
+.FirstMessage {
+  color: #ffffff;
+  text-align: start;
+  font-size: 12px;
+  max-width: 600px;
+
+}
+
+.FirstMessage p {
+  margin: 0em;
+}
+
+.Quote p {
+  margin: 0em;
+}
+
+.FirstMessage b {
+  color: #619bff
+}
+
+.Quote b {
+  color: #619bff
 }
