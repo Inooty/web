@@ -1,0 +1,44 @@
+
+.body  {
+  background: #191a24;
+  display: flex;
+  font-family: "JetBrains Mono", monospace;
+}
+
+.Main {
+  align-items: center;
+  flex: 1;
+  border: solid;
+  color: #ffffff;
+  padding: 2em;
+  margin: 2em;
+}
+
+.GreetingPhoto {
+    display: flex;
+    text-align: end;
+    align-items: center;
+    gap: 20px;
+    color: #afafaf;
+}
+
+.Paragraph {
+  text-align: end;
+}
+
+.MainPara {
+  text-align: end;
+  color: #ffffff;
+
+}
+
+.SideBar {
+  display: flex
+  flex-direction: column;
+  width: 130px;
+  height: 98vh;
+  background: black;
+  color: green;
+  padding: 1px;
+  text-align: center;
+}
