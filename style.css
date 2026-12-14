@@ -83,3 +83,18 @@
 .Quote b {
   color: #619bff
 }
+
+.Input input {
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 12px;
+}
+
+.Input {
+  font-family: inherit;
+  color: #61ff76;
+  font-size: 12px;
+}
