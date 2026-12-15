@@ -27,6 +27,11 @@
     border: none;
   }
 
+  #Output {
+    font-family: inherit;
+    font-size: 12px;
+  }
+
 .Quote {
   font-size: 12px;
   text-align: start;
